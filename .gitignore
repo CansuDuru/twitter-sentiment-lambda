@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+
+# Tool artifacts
+.github/
+.vscode/
+.idea/
+
+# Build output
+flink-java/target/
+
+# Binary dependencies (see README for how to obtain them)
+*.jar
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
